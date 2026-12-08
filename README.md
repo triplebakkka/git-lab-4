@@ -1,3 +1,3 @@
-# git-lab-3
+# git-lab-4
 Варіант 8
-Дмитро Ш. З-41 
+Language - Python
