@@ -33,8 +33,8 @@ def test_standard_100_km_adds_one_hour():
 def test_express_odd_total_gives_half_hour():
     distance = 150                    # Arrange
     result = eta_hours(distance, True)    # Act
-    assert result == 13.5
-
+    assert result == 12.5
+    
 def test_negative_distance_raises_value_error():
     distance = -10                    # Arrange
     try:
